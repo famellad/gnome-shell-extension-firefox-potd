@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later
 /**
  * Preferences for Firefox Picture of the Day Wallpaper.
  */
@@ -16,11 +16,14 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
         const _ = this.gettext.bind(this);
         const settings = this.getSettings();
 
-        const page = new Adw.PreferencesPage();
-        window.add(page);
+        // ------------------------------------------------------------------
+        // --- Behavior tab -------------------------------------------------
+        // ------------------------------------------------------------------
+        const behaviorPage = new Adw.PreferencesPage({ title: _('Behavior'), icon_name: 'preferences-system-symbolic' });
+        window.add(behaviorPage);
 
-        const generalGroup = new Adw.PreferencesGroup({ title: _('Behavior') });
-        page.add(generalGroup);
+        const generalBehaviorGroup = new Adw.PreferencesGroup();
+        behaviorPage.add(generalBehaviorGroup);
 
         // --- Picture mode -------------------------------------------------
         // PICTURE_MODES is a name->enum-VALUE map (see helper.js); the combo
@@ -45,7 +48,7 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
             pmStore.append(pmLabel);
         modeRow.model = pmStore;
         modeRow.selected = initial;
-
+        
         // Property access, not set_* C-names: this build exposes neither form
         // reliably, but properties always work.
         modeRow.connect('notify::selected', () => {
@@ -54,7 +57,7 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
                 settings.set_string('picture-mode', m);
             }
         });
-        generalGroup.add(modeRow);
+        generalBehaviorGroup.add(modeRow);
 
         // --- Refresh interval ---------------------------------------------
         const refreshAdj = new Gtk.Adjustment({ lower: 60, upper: 86400, stepIncrement: 1 });
@@ -67,9 +70,40 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
         intervalRow.connect('notify::value', () => {
             settings.set_uint('interval-seconds', Math.round(intervalRow.value));
         });
-        generalGroup.add(intervalRow);
+        generalBehaviorGroup.add(intervalRow);
 
-        // --- Attribution overlay --------------------------------------------
+        // --- Old pictures to keep ----------------------------------------------
+        const keepAdj = new Gtk.Adjustment({ lower: 0, upper: 999, stepIncrement: 1 });
+        const keepRow = new Adw.SpinRow({
+            title: _('Old pictures to keep'),
+            subtitle: _('How many picture files are kept in the storage directory. 0 keeps all of them.'),
+            adjustment: keepAdj,
+        });
+        keepRow.value = settings.get_uint('keep-pictures');
+        keepRow.connect('notify::value', () => {
+            settings.set_uint('keep-pictures', Math.round(keepRow.value));
+        });
+        generalBehaviorGroup.add(keepRow);
+
+        // ------------------------------------------------------------------
+        // --- Appearance tab -----------------------------------------------
+        // ------------------------------------------------------------------
+        const appearancePage = new Adw.PreferencesPage({ title: _('Appearance'), icon_name: 'applications-graphics-symbolic' });
+        window.add(appearancePage);
+
+        const generalAppearanceGroup = new Adw.PreferencesGroup();
+        appearancePage.add(generalAppearanceGroup);
+
+        // --- Show attribution toggle ----------------------------------------
+        const showRow = new Adw.SwitchRow({ title: _('Show attribution') });
+        showRow.subtitle = _('Display the attribution overlay on the desktop.');
+        showRow.active = settings.get_boolean('show-attribution');
+        showRow.connect('notify::active', () => {
+            settings.set_boolean('show-attribution', showRow.active);
+        });
+        generalAppearanceGroup.add(showRow);
+
+        // --- Attribution poosition ----------------------------------------
         const CORNERS = ['top-left', 'top-right', 'bottom-left', 'bottom-right'];
 
         const cornerRow = new Adw.ComboRow({ title: _('Attribution position') });
@@ -93,16 +127,7 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
                 settings.set_string('overlay-corner', c);
             }
         });
-        generalGroup.add(cornerRow);
-
-        // --- Show attribution toggle ----------------------------------------
-        const showRow = new Adw.SwitchRow({ title: _('Show attribution') });
-        showRow.subtitle = _('Display the attribution overlay on the desktop.');
-        showRow.active = settings.get_boolean('show-attribution');
-        showRow.connect('notify::active', () => {
-            settings.set_boolean('show-attribution', showRow.active);
-        });
-        generalGroup.add(showRow);
+        generalAppearanceGroup.add(cornerRow);
 
         // --- Vertical offset --------------------------------------------------
         const vOffsetAdj = new Gtk.Adjustment({ lower: 0, upper: 960, stepIncrement: 1 });
@@ -115,24 +140,17 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
         vOffsetRow.connect('notify::value', () => {
             settings.set_uint('attribution-voffset', Math.round(vOffsetRow.value));
         });
-        generalGroup.add(vOffsetRow);
+        generalAppearanceGroup.add(vOffsetRow);
 
-        // --- Old pictures to keep ----------------------------------------------
-        const keepAdj = new Gtk.Adjustment({ lower: 0, upper: 999, stepIncrement: 1 });
-        const keepRow = new Adw.SpinRow({
-            title: _('Old pictures to keep'),
-            subtitle: _('How many picture files are kept in the storage directory. 0 keeps all of them.'),
-            adjustment: keepAdj,
-        });
-        keepRow.value = settings.get_uint('keep-pictures');
-        keepRow.connect('notify::value', () => {
-            settings.set_uint('keep-pictures', Math.round(keepRow.value));
-        });
-        generalGroup.add(keepRow);
+        // ------------------------------------------------------------------
+        // --- About tab ----------------------------------------------------
+        // ------------------------------------------------------------------
+        const aboutPage = new Adw.PreferencesPage({ title: _('About'), icon_name: 'help-about-symbolic' });
+        window.add(aboutPage);
 
-        // --- Attribution ---------------------------------------------------
+        // --- POTD Attribution ---------------------------------------------
         const attributionGroup = new Adw.PreferencesGroup({ title: _('Picture of the Day') });
-        page.add(attributionGroup);
+        aboutPage.add(attributionGroup);
 
         // Meta missing/corrupt → loadMeta() returns null; just show nothing extra.
         const meta = loadMeta();
@@ -152,5 +170,13 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
         } else {
             attributionGroup.add(new Adw.ActionRow({ title: _('No picture fetched yet.') }));
         }
+
+        // --- Extension Attribution ----------------------------------------
+        const aboutGroup = new Adw.PreferencesGroup({ title: _('About the Extension') });
+        aboutPage.add(aboutGroup);
+        
+        aboutGroup.add(new Adw.ActionRow({ title: _('Extension by Felipe Mellado U. 🇨🇱') }));
+        aboutGroup.add(new Adw.ActionRow({ title: 'https://github.com/famellad/gnome-shell-extension-firefox-potd' }));
+        aboutGroup.add(new Adw.ActionRow({ title: _('Licensed under LGPL-2.1, 2026') }));
     }
 }

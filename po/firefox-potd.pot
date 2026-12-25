@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 12:27-0300\n"
+"POT-Creation-Date: 2026-12-25 17:44-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: extension.js:35 extension.js:161 prefs.js:134 prefs.js:141
+#: extension.js:35 extension.js:161 prefs.js:152 prefs.js:159
 msgid "Picture of the Day"
 msgstr ""
 
-#: extension.js:163 prefs.js:146
+#: extension.js:163 prefs.js:164
 msgid "Photo by"
 msgstr ""
 
@@ -33,100 +33,120 @@ msgstr ""
 msgid "Behavior"
 msgstr ""
 
-#: prefs.js:33
+#: prefs.js:36
 msgid "Picture mode"
 msgstr ""
 
-#: prefs.js:34
+#: prefs.js:37
 msgid "How the wallpaper image is rendered on screen."
 msgstr ""
 
-#: prefs.js:38
+#: prefs.js:41
 msgid "Wallpaper"
 msgstr ""
 
-#: prefs.js:39
+#: prefs.js:42
 msgid "Centered"
 msgstr ""
 
-#: prefs.js:40
+#: prefs.js:43
 msgid "Scaled"
 msgstr ""
 
-#: prefs.js:41
+#: prefs.js:44
 msgid "Stretched"
 msgstr ""
 
-#: prefs.js:42
+#: prefs.js:45
 msgid "Zoom (Default)"
 msgstr ""
 
-#: prefs.js:43
+#: prefs.js:46
 msgid "Spanned (across monitors)"
 msgstr ""
 
-#: prefs.js:62
+#: prefs.js:65
 msgid "Refresh interval"
 msgstr ""
 
-#: prefs.js:63
+#: prefs.js:66
 msgid "How often to re-fetch the picture (seconds)."
 msgstr ""
 
-#: prefs.js:75
-msgid "Attribution position"
-msgstr ""
-
-#: prefs.js:76
-msgid "Screen corner that shows the attribution overlay."
-msgstr ""
-
-#: prefs.js:80
-msgid "Top left"
-msgstr ""
-
-#: prefs.js:81
-msgid "Top right"
-msgstr ""
-
-#: prefs.js:82
-msgid "Bottom left"
-msgstr ""
-
-#: prefs.js:83
-msgid "Bottom right"
-msgstr ""
-
-#: prefs.js:99
-msgid "Show attribution"
-msgstr ""
-
-#: prefs.js:100
-msgid "Display the attribution overlay on the desktop."
-msgstr ""
-
-#: prefs.js:110
-msgid "Attribution vertical offset"
-msgstr ""
-
-#: prefs.js:111
-msgid "Distance from the nearest horizontal border, in pixels."
-msgstr ""
-
-#: prefs.js:123
+#: prefs.js:78
 msgid "Old pictures to keep"
 msgstr ""
 
-#: prefs.js:124
+#: prefs.js:79
 msgid ""
 "How many picture files are kept in the storage directory. 0 keeps all of "
 "them."
 msgstr ""
 
-#: prefs.js:150
+#: prefs.js:91
+msgid "Appearance"
+msgstr ""
+
+#: prefs.js:98
+msgid "Show attribution"
+msgstr ""
+
+#: prefs.js:99
+msgid "Display the attribution overlay on the desktop."
+msgstr ""
+
+#: prefs.js:109
+msgid "Attribution position"
+msgstr ""
+
+#: prefs.js:110
+msgid "Screen corner that shows the attribution overlay."
+msgstr ""
+
+#: prefs.js:114
+msgid "Top left"
+msgstr ""
+
+#: prefs.js:115
+msgid "Top right"
+msgstr ""
+
+#: prefs.js:116
+msgid "Bottom left"
+msgstr ""
+
+#: prefs.js:117
+msgid "Bottom right"
+msgstr ""
+
+#: prefs.js:135
+msgid "Attribution vertical offset"
+msgstr ""
+
+#: prefs.js:136
+msgid "Distance from the nearest horizontal border, in pixels."
+msgstr ""
+
+#: prefs.js:148
+msgid "About"
+msgstr ""
+
+#: prefs.js:168
 msgid "License"
 msgstr ""
 
-#: prefs.js:153
+#: prefs.js:171
 msgid "No picture fetched yet."
+msgstr ""
+
+#: prefs.js:175
+msgid "About the Extension"
+msgstr ""
+
+#: prefs.js:178
+msgid "Extension by Felipe Mellado U."
+msgstr ""
+
+#: prefs.js:180
+msgid "Licensed under LGPL-2.1, 2026"
 msgstr ""

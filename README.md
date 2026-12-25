@@ -90,7 +90,7 @@ What that means concretely:
 
 ## License
 
-SPDX-License-Identifier: GPL-2.0-or-later. Picture-of-the-day images are sourced from Wikimedia
+SPDX-License-Identifier: LGPL-2.1-or-later. Picture-of-the-day images are sourced from Wikimedia
 Commons under their respective free licenses - see each photo's file page (left-click the
 pill) for exact terms and attribution.
 
