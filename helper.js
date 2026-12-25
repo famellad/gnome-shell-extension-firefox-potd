@@ -45,7 +45,7 @@ export async function fetchFeed(endpoint, cancellable) {
 
 /** Map the raw Merino shape onto ours. Returns null when no usable image.
  *  Deliberately NO thumbnail fallback: a low-res wallpaper applied silently
- *  is worse than skipping the day — missing hi-res means "no usable image",
+ *  is worse than skipping the day - missing hi-res means "no usable image",
  *  and tomorrow's refresh self-heals. */
 export function normalize(raw) {
     const imageUrl = typeof raw.high_res_image_url === 'string' && raw.high_res_image_url

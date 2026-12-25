@@ -73,7 +73,7 @@ export class AttributionOverlay {
             reactive: true,
         });
         
-        // Blur fix attempt for the hover scale — clearing the redirect flag
+        // Blur fix attempt for the hover scale - clearing the redirect flag
         // to force a redraw did NOT work (session 31, placebo confirmed), and
         // the scaling itself is disabled anyway. Parked here until a real
         // workaround exists:

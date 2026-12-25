@@ -1,8 +1,8 @@
 # Firefox Picture of the Day Wallpaper
 
-A GNOME Shell extension that fetches the **Wikimedia Commons picture of the day** —
+A GNOME Shell extension that fetches the **Wikimedia Commons picture of the day** -
 the same feed Mozilla's Merino service powers, and the one Firefox's new-tab wallpaper
-widget uses — and sets it as your desktop wallpaper. It also shows a small attribution
+widget uses - and sets it as your desktop wallpaper. It also shows a small attribution
 pill (camera icon + author name) in any screen corner, with full photo credits on click.
 
 Works on GNOME Shell 51. Only tested in Wayland.
@@ -21,7 +21,11 @@ Works on GNOME Shell 51. Only tested in Wayland.
 
 From source (development / personal use):
 
+Clone this repository
+
+Then:
 ```sh
+cd gnome-shell-extension-firefox-potd
 ln -s "$PWD" ~/.local/share/gnome-shell/extensions/firefox-potd@famellad.github.io
 gnome-extensions enable firefox-potd@famellad.github.io
 ```
@@ -31,12 +35,25 @@ Or build a zip with `gnome-extensions pack --podir=po` and install via the Exten
 > **Note:** after editing files in place, code changes need a full session restart on
 > Wayland (`enable`/`disable` toggling is **NOT** enough).
 
+## Uninstallation
+
+Remove the symlink and the stored pictures:
+
+```sh
+rm ~/.local/share/gnome-shell/extensions/firefox-potd@famellad.github.io
+# And only if you want to remove the photos, otherwise you can safely remove just the JSON instead
+rm -r ~/Pictures/Firefox-POTD
+```
+
+> **WARNING:** read every `rm` command you run - character by character if needed.
+> Tab-completing a path into the void is how extensions (and home directories) die.
+
 ## Settings
 
 | Key | Default | Meaning |
 | --- | --- | --- |
 | `picture-mode` | `zoom` | How the image is rendered on the desktop |
-| `interval-seconds` | `3600` | Refresh interval, clamped to 60–86400 s |
+| `interval-seconds` | `3600` | Refresh interval, clamped to 60-86400 s |
 | `overlay-corner` | `bottom-left` | Which corner hosts the attribution pill |
 | `show-attribution` | `true` | Show/hide the overlay entirely (really tempted to disable this because credit is important kids) |
 | `attribution-voffset` | `28` | Distance from the "nearest" (don't ask) horizontal border, in px |
@@ -56,8 +73,8 @@ glib-compile-schemas --strict --targetdir=schemas schemas  # only if the schema 
 
 This extension was built with assistance from a locally running AI coding assistant. That
 is a deliberate workflow choice, not "vibe coding": GNOME Shell development is unusually
-byzantine for personal-tooling work — I'm talking hard-to-find St/Clutter/CSS quirks (silently-dropped
-CSS properties anyone??). The AI handled research against primary sources (GNOME shell source code, mailing lists, docs) and a good part of the internal wiring; every change in this repo was verified by running it — parse checks, standalone `gjs` probes against the live feed and
+byzantine for personal-tooling work - I'm talking hard-to-find St/Clutter/CSS quirks (silently-dropped
+CSS properties anyone??). The AI handled research against primary sources (GNOME shell source code, mailing lists, docs) and a good part of the internal wiring; every change in this repo was verified by running it - parse checks, standalone `gjs` probes against the live feed and
 storage layer, and manual testing in a nested devkit session.
 
 What that means concretely:
@@ -72,7 +89,7 @@ What that means concretely:
 ## License
 
 SPDX-License-Identifier: GPL-2.0-or-later. Picture-of-the-day images are sourced from Wikimedia
-Commons under their respective free licenses — see each photo's file page (left-click the
+Commons under their respective free licenses - see each photo's file page (left-click the
 pill) for exact terms and attribution.
 
 ## Issue tracker

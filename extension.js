@@ -109,7 +109,7 @@ export default class FirefoxPotdExtension extends Extension {
     }
 
     _applyMode() {
-        // Map our string setting to the background enum VALUE (explicit map —
+        // Map our string setting to the background enum VALUE (explicit map -
         // positions in any list would silently shift every mode after a
         // removal; see PICTURE_MODES in helper.js).
         const mode = this._settings.get_string('picture-mode');

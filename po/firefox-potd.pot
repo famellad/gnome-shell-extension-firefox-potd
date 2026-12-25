@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 05:43-0300\n"
+"POT-Creation-Date: 2026-12-25 12:27-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: extension.js:35 extension.js:161 prefs.js:135 prefs.js:142
+#: extension.js:35 extension.js:161 prefs.js:134 prefs.js:141
 msgid "Picture of the Day"
 msgstr ""
 
-#: extension.js:163 prefs.js:147
+#: extension.js:163 prefs.js:146
 msgid "Photo by"
 msgstr ""
 
@@ -74,59 +74,59 @@ msgid "How often to re-fetch the picture (seconds)."
 msgstr ""
 
 #: prefs.js:75
-msgid "Top left"
-msgstr ""
-
-#: prefs.js:76
-msgid "Top right"
-msgstr ""
-
-#: prefs.js:77
-msgid "Bottom left"
-msgstr ""
-
-#: prefs.js:78
-msgid "Bottom right"
-msgstr ""
-
-#: prefs.js:81
 msgid "Attribution position"
 msgstr ""
 
-#: prefs.js:82
+#: prefs.js:76
 msgid "Screen corner that shows the attribution overlay."
 msgstr ""
 
-#: prefs.js:100
+#: prefs.js:80
+msgid "Top left"
+msgstr ""
+
+#: prefs.js:81
+msgid "Top right"
+msgstr ""
+
+#: prefs.js:82
+msgid "Bottom left"
+msgstr ""
+
+#: prefs.js:83
+msgid "Bottom right"
+msgstr ""
+
+#: prefs.js:99
 msgid "Show attribution"
 msgstr ""
 
-#: prefs.js:101
+#: prefs.js:100
 msgid "Display the attribution overlay on the desktop."
 msgstr ""
 
-#: prefs.js:111
+#: prefs.js:110
 msgid "Attribution vertical offset"
 msgstr ""
 
-#: prefs.js:112
+#: prefs.js:111
 msgid "Distance from the nearest horizontal border, in pixels."
 msgstr ""
 
-#: prefs.js:124
+#: prefs.js:123
 msgid "Old pictures to keep"
 msgstr ""
 
-#: prefs.js:125
+#: prefs.js:124
 msgid ""
 "How many picture files are kept in the storage directory. 0 keeps all of "
 "them."
 msgstr ""
 
-#: prefs.js:151
+#: prefs.js:150
 msgid "License"
 msgstr ""
 
-#: prefs.js:154
+#: prefs.js:153
 msgid "No picture fetched yet."
 msgstr ""

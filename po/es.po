@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: firefox-potd\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 05:43-0300\n"
+"POT-Creation-Date: 2026-12-25 12:27-0300\n"
 "PO-Revision-Date: 2026-12-24 22:44-0300\n"
 "Last-Translator: Felipe Mellado <famellad@gmail.com>\n"
 "Language-Team: Spanish\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Gtranslator 51.0\n"
 
-#: extension.js:35 extension.js:161 prefs.js:135 prefs.js:142
+#: extension.js:35 extension.js:161 prefs.js:134 prefs.js:141
 msgid "Picture of the Day"
 msgstr "Imagen del día"
 
-#: extension.js:163 prefs.js:147
+#: extension.js:163 prefs.js:146
 msgid "Photo by"
 msgstr "Foto de"
 
@@ -74,50 +74,50 @@ msgid "How often to re-fetch the picture (seconds)."
 msgstr "Cada cuántos segundos se vuelve a descargar la imagen."
 
 #: prefs.js:75
-msgid "Top left"
-msgstr "Superior izquierda"
-
-#: prefs.js:76
-msgid "Top right"
-msgstr "Superior derecha"
-
-#: prefs.js:77
-msgid "Bottom left"
-msgstr "Inferior izquierda"
-
-#: prefs.js:78
-msgid "Bottom right"
-msgstr "Inferior derecha"
-
-#: prefs.js:81
 msgid "Attribution position"
 msgstr "Posición de la atribución"
 
-#: prefs.js:82
+#: prefs.js:76
 msgid "Screen corner that shows the attribution overlay."
 msgstr "Esquina de la pantalla donde se muestra la atribución."
 
-#: prefs.js:100
+#: prefs.js:80
+msgid "Top left"
+msgstr "Superior izquierda"
+
+#: prefs.js:81
+msgid "Top right"
+msgstr "Superior derecha"
+
+#: prefs.js:82
+msgid "Bottom left"
+msgstr "Inferior izquierda"
+
+#: prefs.js:83
+msgid "Bottom right"
+msgstr "Inferior derecha"
+
+#: prefs.js:99
 msgid "Show attribution"
 msgstr "Mostrar atribución"
 
-#: prefs.js:101
+#: prefs.js:100
 msgid "Display the attribution overlay on the desktop."
 msgstr "Muestra la atribución en el escritorio."
 
-#: prefs.js:111
+#: prefs.js:110
 msgid "Attribution vertical offset"
 msgstr "Desplazamiento vertical de la atribución"
 
-#: prefs.js:112
+#: prefs.js:111
 msgid "Distance from the nearest horizontal border, in pixels."
 msgstr "Distancia al borde horizontal más cercano, en píxeles."
 
-#: prefs.js:124
+#: prefs.js:123
 msgid "Old pictures to keep"
 msgstr "Imágenes antiguas que conservar"
 
-#: prefs.js:125
+#: prefs.js:124
 msgid ""
 "How many picture files are kept in the storage directory. 0 keeps all of "
 "them."
@@ -125,11 +125,11 @@ msgstr ""
 "Cuantas imágenes se conservan en el directorio de almacenamiento. 0 las "
 "conserva todas."
 
-#: prefs.js:151
+#: prefs.js:150
 msgid "License"
 msgstr "Licencia"
 
-#: prefs.js:154
+#: prefs.js:153
 msgid "No picture fetched yet."
 msgstr "Aún no se ha descargado una imagen."
 

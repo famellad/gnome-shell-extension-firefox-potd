@@ -33,8 +33,8 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
         const modeRow = new Adw.ComboRow({ title: _('Picture mode') });
         modeRow.subtitle = _('How the wallpaper image is rendered on screen.');
 
-        const store = new Gtk.StringList();
-        for (const label of [
+        const pmStore = new Gtk.StringList();
+        for (const pmLabel of [
             _('Wallpaper'),
             _('Centered'),
             _('Scaled'),
@@ -42,8 +42,8 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
             _('Zoom (Default)'),
             _('Spanned (across monitors)'),
         ])
-            store.append(label);
-        modeRow.model = store;
+            pmStore.append(pmLabel);
+        modeRow.model = pmStore;
         modeRow.selected = initial;
 
         // Property access, not set_* C-names: this build exposes neither form
@@ -57,11 +57,11 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
         generalGroup.add(modeRow);
 
         // --- Refresh interval ---------------------------------------------
-        const adjustment = new Gtk.Adjustment({ lower: 60, upper: 86400, stepIncrement: 1 });
+        const refreshAdj = new Gtk.Adjustment({ lower: 60, upper: 86400, stepIncrement: 1 });
         const intervalRow = new Adw.SpinRow({
             title: _('Refresh interval'),
             subtitle: _('How often to re-fetch the picture (seconds).'),
-            adjustment,
+            adjustment: refreshAdj,
         });
         intervalRow.value = settings.get_uint('interval-seconds');
         intervalRow.connect('notify::value', () => {
@@ -71,20 +71,19 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
 
         // --- Attribution overlay --------------------------------------------
         const CORNERS = ['top-left', 'top-right', 'bottom-left', 'bottom-right'];
-        const cornerLabels = {
-            'top-left': _('Top left'),
-            'top-right': _('Top right'),
-            'bottom-left': _('Bottom left'),
-            'bottom-right': _('Bottom right'),
-        };
 
         const cornerRow = new Adw.ComboRow({ title: _('Attribution position') });
         cornerRow.subtitle = _('Screen corner that shows the attribution overlay.');
 
         const cornerStore = new Gtk.StringList();
-        for (const c of CORNERS) {
-            cornerStore.append(cornerLabels[c]);
-        }
+        for (const label of [
+            _('Top left'),
+            _('Top right'),
+            _('Bottom left'),
+            _('Bottom right'),
+        ])
+            cornerStore.append(label);
+
         cornerRow.model = cornerStore;
         cornerRow.selected = Math.max(0, CORNERS.indexOf(settings.get_string('overlay-corner')));
 
@@ -146,7 +145,7 @@ export default class FirefoxPotdPrefs extends ExtensionPreferences {
             if (meta.author) {
                 attributionGroup.add(new Adw.ActionRow({ title: `${_('Photo by')}: ${meta.author}` }));
             }
-
+            
             if (meta.licenseLabel) {
                 attributionGroup.add(new Adw.ActionRow({ title: `${_('License')}: ${meta.licenseLabel}` }));
             }
