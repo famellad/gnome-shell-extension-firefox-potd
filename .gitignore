@@ -1,0 +1,10 @@
+# Editor / tool backup files (the eternal "~" problem).
+*~
+\#*\#
+.\#*
+*.swp
+*.bak
+*.orig
+
+# Misc OS noise, if it ever shows up on this machine.
+.DS_Store

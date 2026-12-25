@@ -1,0 +1,140 @@
+# Spanish translation for firefox-potd@famellad.github.io.
+# This file is distributed under the same license as the package.
+# Felipe Mellado <famellad@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: firefox-potd\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 05:43-0300\n"
+"PO-Revision-Date: 2026-12-24 22:44-0300\n"
+"Last-Translator: Felipe Mellado <famellad@gmail.com>\n"
+"Language-Team: Spanish\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 51.0\n"
+
+#: extension.js:35 extension.js:161 prefs.js:135 prefs.js:142
+msgid "Picture of the Day"
+msgstr "Imagen del día"
+
+#: extension.js:163 prefs.js:147
+msgid "Photo by"
+msgstr "Foto de"
+
+#: extension.js:163
+msgid "Uncredited"
+msgstr "Sin Crédito"
+
+#: prefs.js:22
+msgid "Behavior"
+msgstr "Comportamiento"
+
+#: prefs.js:33
+msgid "Picture mode"
+msgstr "Modo de imagen"
+
+#: prefs.js:34
+msgid "How the wallpaper image is rendered on screen."
+msgstr "Cómo se muestra la imagen de fondo en pantalla."
+
+#: prefs.js:38
+msgid "Wallpaper"
+msgstr "Fondo de pantalla"
+
+#: prefs.js:39
+msgid "Centered"
+msgstr "Centrado"
+
+#: prefs.js:40
+msgid "Scaled"
+msgstr "Escalado"
+
+#: prefs.js:41
+msgid "Stretched"
+msgstr "Estirado"
+
+#: prefs.js:42
+msgid "Zoom (Default)"
+msgstr "Ajustar (predeterminado)"
+
+#: prefs.js:43
+msgid "Spanned (across monitors)"
+msgstr "Extendida (multi-monitores)"
+
+#: prefs.js:62
+msgid "Refresh interval"
+msgstr "Intervalo de actualización"
+
+#: prefs.js:63
+msgid "How often to re-fetch the picture (seconds)."
+msgstr "Cada cuántos segundos se vuelve a descargar la imagen."
+
+#: prefs.js:75
+msgid "Top left"
+msgstr "Superior izquierda"
+
+#: prefs.js:76
+msgid "Top right"
+msgstr "Superior derecha"
+
+#: prefs.js:77
+msgid "Bottom left"
+msgstr "Inferior izquierda"
+
+#: prefs.js:78
+msgid "Bottom right"
+msgstr "Inferior derecha"
+
+#: prefs.js:81
+msgid "Attribution position"
+msgstr "Posición de la atribución"
+
+#: prefs.js:82
+msgid "Screen corner that shows the attribution overlay."
+msgstr "Esquina de la pantalla donde se muestra la atribución."
+
+#: prefs.js:100
+msgid "Show attribution"
+msgstr "Mostrar atribución"
+
+#: prefs.js:101
+msgid "Display the attribution overlay on the desktop."
+msgstr "Muestra la atribución en el escritorio."
+
+#: prefs.js:111
+msgid "Attribution vertical offset"
+msgstr "Desplazamiento vertical de la atribución"
+
+#: prefs.js:112
+msgid "Distance from the nearest horizontal border, in pixels."
+msgstr "Distancia al borde horizontal más cercano, en píxeles."
+
+#: prefs.js:124
+msgid "Old pictures to keep"
+msgstr "Imágenes antiguas que conservar"
+
+#: prefs.js:125
+msgid ""
+"How many picture files are kept in the storage directory. 0 keeps all of "
+"them."
+msgstr ""
+"Cuantas imágenes se conservan en el directorio de almacenamiento. 0 las "
+"conserva todas."
+
+#: prefs.js:151
+msgid "License"
+msgstr "Licencia"
+
+#: prefs.js:154
+msgid "No picture fetched yet."
+msgstr "Aún no se ha descargado una imagen."
+
+#~ msgid "None"
+#~ msgstr "Ninguno"
+
+#~ msgid "Appearance"
+#~ msgstr "Apariencia"

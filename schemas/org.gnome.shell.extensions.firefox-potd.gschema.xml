@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.firefox-potd" path="/org/gnome/shell/extensions/firefox-potd/">
+    <key name="picture-mode" type="s">
+      <summary>Wallpaper picture-options mode</summary>
+      <description>How the image is rendered: none, wallpaper, centered, scaled, stretched, zoom or spanned.</description>
+      <default>'zoom'</default>
+    </key>
+    <key name="interval-seconds" type="u">
+      <summary>Refresh interval in seconds</summary>
+      <description>How often the extension re-fetches and applies the picture. Default: one hour.</description>
+      <range min="60" max="86400"/>
+      <default>3600</default>
+    </key>
+    <key name="overlay-corner" type="s">
+      <summary>Corners position of the attribution overlay</summary>
+      <description>Which screen corner hosts the author overlay: top-left, top-right, bottom-left or bottom-right. On right-hand corners the camera icon sits to the RIGHT of the author name.</description>
+      <default>'bottom-left'</default>
+    </key>
+    <key name="show-attribution" type="b">
+      <summary>Show attribution overlay</summary>
+      <description>Whether the author/attribution overlay is displayed on the desktop at all.</description>
+      <default>true</default>
+    </key>
+    <key name="attribution-voffset" type="u">
+      <summary>Attribution vertical offset (pixels)</summary>
+      <description>Distance of the attribution from its closest horizontal border: top edge for top corners, bottom edge for bottom corners.</description>
+      <range min="0" max="960"/>
+      <default>28</default>
+    </key>
+    <key name="keep-pictures" type="u">
+      <summary>Old pictures to keep</summary>
+      <description>How many image files are kept in the storage directory. 0 means all of them. Checked when a new picture is downloaded.</description>
+      <range min="0" max="999"/>
+      <default>0</default>
+    </key>
+  </schema>
+</schemalist>
