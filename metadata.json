@@ -3,6 +3,7 @@
   "name": "Firefox Picture of the Day Wallpaper",
   "description": "Sets the Wikimedia Commons picture of the day — fetched from Mozilla's Merino feed, exactly like Firefox's home wallpaper widget — as the GNOME desktop wallpaper.",
   "shell-version": ["51"],
+  "icon": "icon.png",
   "url": "https://github.com/famellad/gnome-shell-extension-firefox-potd/issues",
   "settings-schema": "org.gnome.shell.extensions.firefox-potd",
   "gettext-domain": "firefox-potd@famellad.github.io"

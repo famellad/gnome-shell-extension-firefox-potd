@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: LGPL-2.1-or-later
 // Transport layer for the picture-of-the-day feed. No shell imports here: this
 // module must stay loadable from any process context.
-// AI generated, human reviewed.
 
 import GLib from 'gi://GLib';
 import Gio from 'gi://Gio';

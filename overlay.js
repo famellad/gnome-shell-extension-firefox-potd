@@ -74,9 +74,8 @@ export class AttributionOverlay {
         });
         
         // Blur fix attempt for the hover scale - clearing the redirect flag
-        // to force a redraw did NOT work (session 31, placebo confirmed), and
-        // the scaling itself is disabled anyway. Parked here until a real
-        // workaround exists:
+        // to force a redraw did NOT work.
+        // Parked here until a real workaround exists:
         // this._actor.offscreen_redirect = 0;
 
         // The :hover pseudo-class only fires when hover tracking is on - set

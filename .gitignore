@@ -8,3 +8,6 @@
 
 # Misc OS noise, if it ever shows up on this machine.
 .DS_Store
+
+# Local screenshot scratch space (personal-stuff scrubbing in progress).
+/screenshots/
