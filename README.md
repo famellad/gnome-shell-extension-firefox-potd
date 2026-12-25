@@ -30,6 +30,8 @@ ln -s "$PWD" ~/.local/share/gnome-shell/extensions/firefox-potd@famellad.github.
 gnome-extensions enable firefox-potd@famellad.github.io
 ```
 
+Then log out and log back in, go into your Extensions or Extension Manager app and enable Firefox Picture of the Day.
+
 Or build a zip with `gnome-extensions pack --podir=po` and install via the Extensions app.
 
 > **Note:** after editing files in place, code changes need a full session restart on
